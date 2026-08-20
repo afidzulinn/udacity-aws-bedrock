@@ -1,0 +1,25 @@
+{
+  "ResponseMetadata": {
+    "RequestId": "c32a4cd1-3c46-4224-b8ab-29d0effa03bd",
+    "HTTPStatusCode": 202,
+    "HTTPHeaders": {
+      "date": "Thu, 20 Aug 2026 13:41:51 GMT",
+      "content-type": "application/json",
+      "content-length": "497",
+      "connection": "keep-alive",
+      "x-amzn-requestid": "c32a4cd1-3c46-4224-b8ab-29d0effa03bd",
+      "x-amz-apigw-id": "CZ2U3FKdoAMEbKA=",
+      "x-amzn-trace-id": "Root=1-6a87041e-46d7384f71060cf517755759"
+    },
+    "RetryAttempts": 0
+  },
+  "agentRuntimeArn": "arn:aws:bedrock-agentcore:us-east-1:430913788709:runtime/CustomerSupportBugAgent-JmAZZMB6Jm",
+  "agentRuntimeId": "CustomerSupportBugAgent-JmAZZMB6Jm",
+  "workloadIdentityDetails": {
+    "workloadIdentityArn": "arn:aws:bedrock-agentcore:us-east-1:430913788709:workload-identity-directory/default/workload-identity/CustomerSupportBugAgent-JmAZZMB6Jm"
+  },
+  "agentRuntimeVersion": "3",
+  "createdAt": "2026-08-20 12:18:05.038258+00:00",
+  "lastUpdatedAt": "2026-08-20 13:41:50.835350+00:00",
+  "status": "UPDATING"
+}

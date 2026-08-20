@@ -1,0 +1,17 @@
+{
+  "ResponseMetadata": {
+    "RequestId": "612610a4-d8d5-47e1-950c-20bb9ba6c5d6",
+    "HTTPStatusCode": 200,
+    "HTTPHeaders": {
+      "date": "Thu, 20 Aug 2026 13:41:38 GMT",
+      "content-type": "application/json",
+      "content-length": "18",
+      "connection": "keep-alive",
+      "x-amzn-requestid": "612610a4-d8d5-47e1-950c-20bb9ba6c5d6",
+      "x-amz-apigw-id": "CZ2S9EhVIAMEChA=",
+      "x-amzn-trace-id": "Root=1-6a870412-4fb5ac0039fa267e4cb25fc4"
+    },
+    "RetryAttempts": 0
+  },
+  "validations": []
+}

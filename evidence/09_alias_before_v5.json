@@ -1,0 +1,28 @@
+{
+  "ResponseMetadata": {
+    "RequestId": "1cb9646f-762b-40f5-8ae1-13bdfea812da",
+    "HTTPStatusCode": 200,
+    "HTTPHeaders": {
+      "date": "Thu, 20 Aug 2026 13:41:43 GMT",
+      "content-type": "application/json",
+      "content-length": "313",
+      "connection": "keep-alive",
+      "x-amzn-requestid": "1cb9646f-762b-40f5-8ae1-13bdfea812da",
+      "x-amz-apigw-id": "CZ2TrFyjIAMEDEg=",
+      "x-amzn-trace-id": "Root=1-6a870417-1f2c63f223c83d5752ad42ce"
+    },
+    "RetryAttempts": 0
+  },
+  "name": "v1",
+  "description": "SAFE V5.5 final tested alias",
+  "routingConfiguration": [
+    {
+      "flowVersion": "4"
+    }
+  ],
+  "flowId": "1SJH6M6531",
+  "id": "5FY23CTJZ1",
+  "arn": "arn:aws:bedrock:us-east-1:430913788709:flow/1SJH6M6531/alias/5FY23CTJZ1",
+  "createdAt": "2026-08-20 13:02:30.236554+00:00",
+  "updatedAt": "2026-08-20 13:02:30.236554+00:00"
+}

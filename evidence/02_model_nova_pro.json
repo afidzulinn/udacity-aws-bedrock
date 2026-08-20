@@ -1,0 +1,9 @@
+{
+  "modelId": "amazon.nova-pro-v1:0",
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 7,
+    "outputTokens": 3,
+    "totalTokens": 10
+  }
+}

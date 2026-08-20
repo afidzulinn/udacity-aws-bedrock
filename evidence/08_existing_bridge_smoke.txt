@@ -1,0 +1,1 @@
+I need a little more information before I can create the bug report. Please provide the steps to reproduce the issue and the environment (for example browser, operating system, device, or app/version — any one is sufficient).

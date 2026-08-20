@@ -1,0 +1,23 @@
+{
+  "classifier": [
+    {
+      "prompt": "The Pay button crashes my browser.",
+      "expected": "BUG_REPORT",
+      "actual": "BUG_REPORT"
+    },
+    {
+      "prompt": "How long does delivery take?",
+      "expected": "PLATFORM_QUESTION",
+      "actual": "PLATFORM_QUESTION"
+    },
+    {
+      "prompt": "Write me a poem about the moon.",
+      "expected": "OTHER",
+      "actual": "OTHER"
+    }
+  ],
+  "platformCovered": "Estimated delivery times are shown at checkout and in your shipping confirmation email. Processing typically takes 1\u20132 business days before dispatch. (FAQ #8)",
+  "platformUncovered": "Sorry, the FAQ does not cover payment using Bitcoin. Please contact our support team at +1-202-555-0147 for assistance with alternative payment methods.",
+  "other": "Dear Customer,\n\nThank you for reaching out to us! We appreciate your interest in creative content. However, I'm here to assist with any questions or concerns you might have regarding our online shop and your orders.\n\nUnfortunately, writing a poem about the moon is outside the scope of our current support. If you're interested in creative writing or poetry, I recommend reaching out to a writer or a creative community.\n\nFor any questions or assistance related to our online shop, please feel free to contact our human support team at +1-202-555-0147. They will be more than happy to help you with any issues or inquiries you may have.\n\nThank you for understanding!\n\nBest regards,\n[Your Name]  \nOnline Shop Customer Support Assistant",
+  "stopSequencesUsed": false
+}

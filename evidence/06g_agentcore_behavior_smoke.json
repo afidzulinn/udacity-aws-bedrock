@@ -1,0 +1,8 @@
+{
+  "incompleteResponse": "I need a little more information before I can create the bug report. Please provide the steps to reproduce the issue and the environment (for example browser, operating system, device, or app/version \u2014 any one is sufficient).",
+  "completeResponse": "Bug report created successfully. Ticket ID: 15007fed-338f-4542-a367-b89ee31c2a92. Status: OPEN.",
+  "newTicketIds": [
+    "15007fed-338f-4542-a367-b89ee31c2a92"
+  ],
+  "environmentRuleVerified": "Chrome 120 on Windows 11 is sufficient"
+}

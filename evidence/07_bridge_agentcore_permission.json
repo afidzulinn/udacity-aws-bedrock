@@ -1,0 +1,7 @@
+{
+  "roleName": "customer-support-agentcore-bridge-role",
+  "policyName": "UdacitySafeV52InvokeAgentRuntime",
+  "runtimeArn": "arn:aws:bedrock-agentcore:us-east-1:430913788709:runtime/CustomerSupportBugAgent-JmAZZMB6Jm",
+  "endpointArn": "arn:aws:bedrock-agentcore:us-east-1:430913788709:runtime/CustomerSupportBugAgent-JmAZZMB6Jm/runtime-endpoint/DEFAULT",
+  "changed": false
+}

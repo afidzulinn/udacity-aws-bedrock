@@ -1,0 +1,59 @@
+{
+  "ResponseMetadata": {
+    "RequestId": "8141659b-ff86-4ea8-92e6-d3e09f981fd4",
+    "HTTPStatusCode": 200,
+    "HTTPHeaders": {
+      "date": "Thu, 20 Aug 2026 13:41:56 GMT",
+      "content-type": "application/json",
+      "content-length": "1248",
+      "connection": "keep-alive",
+      "x-amzn-requestid": "8141659b-ff86-4ea8-92e6-d3e09f981fd4",
+      "x-amz-apigw-id": "CZ2VvEF5oAMEGhA=",
+      "x-amzn-trace-id": "Root=1-6a870424-28b75a0b5bd4b9d519ac3de0"
+    },
+    "RetryAttempts": 0
+  },
+  "agentRuntimeArn": "arn:aws:bedrock-agentcore:us-east-1:430913788709:runtime/CustomerSupportBugAgent-JmAZZMB6Jm",
+  "agentRuntimeName": "CustomerSupportBugAgent",
+  "agentRuntimeId": "CustomerSupportBugAgent-JmAZZMB6Jm",
+  "agentRuntimeVersion": "3",
+  "createdAt": "2026-08-20 12:18:05.038258+00:00",
+  "lastUpdatedAt": "2026-08-20 13:41:56.036548+00:00",
+  "roleArn": "arn:aws:iam::430913788709:role/AmazonBedrockAgentCoreRuntimeRole_CustomerSupport",
+  "networkConfiguration": {
+    "networkMode": "PUBLIC"
+  },
+  "status": "READY",
+  "lifecycleConfiguration": {
+    "idleRuntimeSessionTimeout": 900,
+    "maxLifetime": 3600
+  },
+  "description": "Udacity customer support bug agent",
+  "workloadIdentityDetails": {
+    "workloadIdentityArn": "arn:aws:bedrock-agentcore:us-east-1:430913788709:workload-identity-directory/default/workload-identity/CustomerSupportBugAgent-JmAZZMB6Jm"
+  },
+  "agentRuntimeArtifact": {
+    "codeConfiguration": {
+      "code": {
+        "s3": {
+          "bucket": "udacity-agentcore-code-430913788709-us-east-1",
+          "prefix": "customer-support-bug-agent/safe-v55-runtime-20260820T134149Z.zip"
+        }
+      },
+      "runtime": "PYTHON_3_12",
+      "entryPoint": [
+        "main.py"
+      ]
+    }
+  },
+  "protocolConfiguration": {
+    "serverProtocol": "HTTP"
+  },
+  "environmentVariables": {
+    "AWS_REGION": "us-east-1",
+    "BUG_LAMBDA_NAME": "create-bug-report-a4aa2830"
+  },
+  "metadataConfiguration": {
+    "requireMMDSV2": true
+  }
+}

@@ -1,0 +1,26 @@
+**/.DS_Store
+**/planning.md
+lesson-4-prompt-refinement/demos/demo3-evals/eval_responses.jsonl
+demo_guides/*
+scripts/*
+# Udacity / AWS secrets - DO NOT COMMIT
+udacity.txt
+.env
+.env.*
+.aws/
+*credentials*
+*.pem
+*.key
+
+# Local automation environments/builds
+.udacity_safe_v5_venv/
+.safe_v5_build/
+.agentcore_build/
+.agentcore_automation_venv/
+__pycache__/
+*.pyc
+# Runtime backups
+evidence/backups/
+# Generated ZIP duplicates repository contents
+customer-support-submission.zip
+.DS_Store

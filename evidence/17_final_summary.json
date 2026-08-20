@@ -1,0 +1,19 @@
+{
+  "flow": {
+    "flowId": "1SJH6M6531",
+    "flowArn": "arn:aws:bedrock:us-east-1:430913788709:flow/1SJH6M6531",
+    "version": "4",
+    "aliasId": "5FY23CTJZ1",
+    "aliasArn": "arn:aws:bedrock:us-east-1:430913788709:flow/1SJH6M6531/alias/5FY23CTJZ1",
+    "aliasName": "v1"
+  },
+  "agentCoreRuntimeArn": "arn:aws:bedrock-agentcore:us-east-1:430913788709:runtime/CustomerSupportBugAgent-JmAZZMB6Jm",
+  "dynamoTable": "BugReports-a4aa2830",
+  "evaluation": {
+    "status": "Skipped",
+    "jobArn": "Skipped",
+    "datasetS3Uri": "Skipped",
+    "resultsS3Uri": "Skipped"
+  },
+  "submissionZip": "/workspace/aws-c1-prompting-llm-reasoning-nd905-cd14762-project/project/starter/customer-support-submission.zip"
+}

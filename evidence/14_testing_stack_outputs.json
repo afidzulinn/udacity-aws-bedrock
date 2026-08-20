@@ -1,0 +1,4 @@
+{
+  "EvalDatasetBucketName": "udacity-agentic-engineer-c1-eval-430913788709",
+  "BedrockEvalRoleArn": "arn:aws:iam::430913788709:role/bedrock-eval-role"
+}

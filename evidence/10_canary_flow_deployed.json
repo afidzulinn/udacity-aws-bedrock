@@ -1,0 +1,8 @@
+{
+  "flowId": "1SJH6M6531",
+  "flowArn": "arn:aws:bedrock:us-east-1:430913788709:flow/1SJH6M6531",
+  "version": "5",
+  "aliasId": "0R6VB2SFKN",
+  "aliasArn": "arn:aws:bedrock:us-east-1:430913788709:flow/1SJH6M6531/alias/0R6VB2SFKN",
+  "aliasName": "safe-v55-canary"
+}
