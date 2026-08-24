@@ -1,0 +1,21 @@
+{
+  "jobName": "flow-eval-resubmit-0824074226",
+  "jobArn": "arn:aws:bedrock:us-east-1:430913788709:evaluation-job/9n2yvhdcq3nh",
+  "status": "Completed",
+  "taskType": "General",
+  "metric": "Builtin.Correctness",
+  "evaluatorModel": "amazon.nova-pro-v1:0",
+  "datasetS3Uri": "s3://udacity-agentic-engineer-c1-eval-430913788709/resubmission/flow-eval-resubmit-0824074226/output_eval_dataset.jsonl",
+  "resultsS3Uri": "s3://udacity-agentic-engineer-c1-eval-430913788709/resubmission-results/flow-eval-resubmit-0824074226/",
+  "correctnessScores": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "averageCorrectness": 1.0,
+  "completedAtUtc": "2026-08-24T07:50:10.927275+00:00"
+}

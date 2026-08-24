@@ -24,3 +24,5 @@ evidence/backups/
 # Generated ZIP duplicates repository contents
 customer-support-submission.zip
 .DS_Store
+.udacity_eval_only_venv/
+*.zip

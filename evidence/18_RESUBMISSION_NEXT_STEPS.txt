@@ -1,0 +1,16 @@
+Evaluation completed.
+
+Job name: flow-eval-resubmit-0824074226
+Status: Completed
+Average Correctness: 1.0
+
+Required screenshots before resubmission:
+- evidence/02-classifier-prompt.png
+- evidence/03-condition-expressions.png
+- evidence/12-evaluation-results.png
+
+For evaluation screenshot:
+Amazon Bedrock -> Evaluations / Model evaluations -> flow-eval-resubmit-0824074226
+
+Then run:
+bash automation/PUSH_RESUBMISSION.sh

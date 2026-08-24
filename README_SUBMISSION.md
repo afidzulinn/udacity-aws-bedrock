@@ -107,10 +107,10 @@ SAFE V5 refuses to start Bedrock Evaluation if any record contains
 
 ## Bedrock Evaluation
 
-Status: Skipped
-Job ARN: Skipped
-Dataset: Skipped
-Results: Skipped
+Status: Completed
+Job ARN: arn:aws:bedrock:us-east-1:430913788709:evaluation-job/9n2yvhdcq3nh
+Dataset: s3://udacity-agentic-engineer-c1-eval-430913788709/resubmission/flow-eval-resubmit-0824074226/output_eval_dataset.jsonl
+Results: s3://udacity-agentic-engineer-c1-eval-430913788709/resubmission-results/flow-eval-resubmit-0824074226/
 Metric: Builtin.Correctness
 Evaluator: amazon.nova-pro-v1:0
 
@@ -136,3 +136,13 @@ preserving BYOI and `Builtin.Correctness`.
 ## Evidence
 
 See `evidence/SCREENSHOTS_REQUIRED.md`.
+
+
+### Resubmission evaluation
+
+- Job: `flow-eval-resubmit-0824074226`
+- Status: **Completed**
+- Task type: `General`
+- Metric: `Builtin.Correctness`
+- Evaluator: `amazon.nova-pro-v1:0`
+- Average Correctness: **1.0**
