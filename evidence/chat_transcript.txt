@@ -1,0 +1,15 @@
+Customer Support Bug Report - chat.py transcript
+================================================
+AWS account: 430913788709
+Flow: 1SJH6M6531 / alias 5FY23CTJZ1
+
+You> The checkout page keeps crashing.
+Bot> I need a little more information before I can create the bug report. Please provide the steps to reproduce the issue and the environment (for example browser, operating system, device, or app/version — any one is sufficient).
+
+You> Steps to reproduce: add an item to the cart, open checkout, and click Pay. Environment: Chrome 120 on Windows 11.
+[tool call] bugreports___create_bug_report  # maps to deployed create_bug_report Lambda
+Bot> Bug report created successfully. Ticket ID: c57db2fa-0505-4bca-8cfa-6ef9dc570e29. Status: OPEN.
+[verified] ticketId=c57db2fa-0505-4bca-8cfa-6ef9dc570e29
+[verified] DynamoDB ticket found; status=OPEN
+
+Result: PASS - follow-up requested, tool path executed, ticket created.

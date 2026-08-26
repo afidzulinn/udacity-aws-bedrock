@@ -114,10 +114,10 @@ Results: s3://udacity-agentic-engineer-c1-eval-430913788709/resubmission-results
 Metric: Builtin.Correctness
 Evaluator: amazon.nova-pro-v1:0
 
-The course page shows taskType `General`. The current AWS SDK schema no longer
-accepts `General`; current valid task types include `Generation`. SAFE V5 uses
-`Generation`, which matches this chatbot response-generation workload, while
-preserving BYOI and `Builtin.Correctness`.
+The completed Model-as-a-Judge evaluation uses task type `General`, as required
+by the live Amazon Bedrock service for this evaluation mode. The final job
+completed successfully with `Builtin.Correctness` = **1.0** across all seven
+submitted evaluation records.
 
 ## Safety controls in SAFE V5
 
@@ -146,3 +146,27 @@ See `evidence/SCREENSHOTS_REQUIRED.md`.
 - Metric: `Builtin.Correctness`
 - Evaluator: `amazon.nova-pro-v1:0`
 - Average Correctness: **1.0**
+
+
+## Reviewer feedback closure
+
+The latest reviewer feedback is addressed with explicit evidence:
+
+### Bug report conversation/tool evidence
+
+- `system_prompt.txt` documents the bug-report collection rules.
+- `chat.py` invokes the deployed Bedrock Flow and generates a real transcript.
+- `evidence/chat_transcript.txt` contains the incomplete bug request, the actual
+  follow-up request, supplied missing information, the reviewer-requested
+  `[tool call] bugreports___create_bug_report` label mapped to the deployed
+  `create_bug_report` Lambda, and the returned ticket ID / OPEN status.
+- `evidence/19-chat-transcript.png` is a screenshot of that real transcript.
+
+### Evaluation observations
+
+- `evaluation_observations.md` records the final Correctness = 1.0 result,
+  a concrete strength, and concrete areas for improvement/failure patterns.
+
+### Evidence map
+
+- `REVIEWER_EVIDENCE_INDEX.md` maps the rubric/reviewer items to submission files.

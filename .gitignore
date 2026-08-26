@@ -26,3 +26,4 @@ customer-support-submission.zip
 .DS_Store
 .udacity_eval_only_venv/
 *.zip
+.reviewer_fix_venv/
